@@ -1,6 +1,7 @@
 import requests
 
-API_KEY = "622683ad-2781-4efd-96b6-af9c82bf31d6"
+import os
+API_KEY = os.environ["BIOPORTAL_API_KEY"]
 
 HEADERS = {
     "Authorization": f"apikey token={API_KEY}"
